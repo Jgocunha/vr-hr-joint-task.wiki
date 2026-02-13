@@ -9,7 +9,7 @@ Collisions were defined as moments when both agents targeted the same object and
 
 Statistical analysis indicated a significant decrease in collisions in the anticipatory condition, demonstrating that predictive action selection successfully reduces coordination conflicts.
 
-![collision_count](https://github.com/user-attachments/assets/4a8022c5-6a19-46a4-b6ca-9e7d06ddbba9)
+![collision_count](https://github.com/user-attachments/assets/cfb53969-f068-4b5f-9be5-892dd4ee258d)
 
 ---
 
@@ -25,8 +25,8 @@ Results showed:
 
 Although mean idle time was slightly lower with anticipation, the difference was not statistically significant.
 
-![human_idle_time](https://github.com/user-attachments/assets/f048d7f3-dab3-4391-aba8-eb6665324785)
-![robot_idle_time](https://github.com/user-attachments/assets/5a09da78-109b-4fb9-8cee-2e8833e682ef)
+![robot_idle_time](https://github.com/user-attachments/assets/4518f059-fcfb-492b-b778-ac8c513c8ec8)
+![human_idle_time](https://github.com/user-attachments/assets/7bc160a0-9550-40f4-90ed-9aacbda08e41)
 
 ---
 
@@ -36,7 +36,7 @@ Task duration captured the total time required to complete each trial. While the
 
 This suggests that anticipation mainly improves coordination quality rather than raw execution speed, likely due to the simplicity of the pick-and-place task.
 
-![task_duration](https://github.com/user-attachments/assets/7a31377a-1eb9-49d6-8fe9-dc651572f41f)
+![task_duration](https://github.com/user-attachments/assets/c809fcad-7acb-43f6-b83b-4bef43870beb)
 
 ---
 
