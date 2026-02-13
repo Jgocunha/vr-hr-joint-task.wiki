@@ -9,7 +9,7 @@ Collisions were defined as moments when both agents targeted the same object and
 
 Statistical analysis indicated a significant decrease in collisions in the anticipatory condition, demonstrating that predictive action selection successfully reduces coordination conflicts.
 
-[collision_count.pdf](https://github.com/user-attachments/files/25294837/collision_count.pdf)
+![collision_count](https://github.com/user-attachments/assets/4a8022c5-6a19-46a4-b6ca-9e7d06ddbba9)
 
 ---
 
