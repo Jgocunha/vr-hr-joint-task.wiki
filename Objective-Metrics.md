@@ -25,8 +25,8 @@ Results showed:
 
 Although mean idle time was slightly lower with anticipation, the difference was not statistically significant.
 
-[robot_idle_time.pdf](https://github.com/user-attachments/files/25294848/robot_idle_time.pdf)
-[human_idle_time.pdf](https://github.com/user-attachments/files/25294849/human_idle_time.pdf)
+![human_idle_time](https://github.com/user-attachments/assets/f048d7f3-dab3-4391-aba8-eb6665324785)
+![robot_idle_time](https://github.com/user-attachments/assets/5a09da78-109b-4fb9-8cee-2e8833e682ef)
 
 ---
 
@@ -36,7 +36,7 @@ Task duration captured the total time required to complete each trial. While the
 
 This suggests that anticipation mainly improves coordination quality rather than raw execution speed, likely due to the simplicity of the pick-and-place task.
 
-[task_duration.pdf](https://github.com/user-attachments/files/25294852/task_duration.pdf)
+![task_duration](https://github.com/user-attachments/assets/7a31377a-1eb9-49d6-8fe9-dc651572f41f)
 
 ---
 
