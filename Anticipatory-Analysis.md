@@ -38,31 +38,24 @@ Kurtosis is slightly heavy-tailed (3.65), indicating a small number of longer-la
 ### Consistency across objects
 Latency is similar across object targets, suggesting the model does not depend strongly on any single object configuration.
 
+---
+
 ## Plots
 
-### 1) Histogram (overall distribution)
+### Histogram (overall distribution)
 
 <img alt="latency_histogram" src="https://github.com/user-attachments/assets/7634f450-3419-4e8b-b196-fbcdf38b9867" />
 
-### 2) ECDF (reliability over latency)
-Most detections occur before ~0.4 s.
-
-<img alt="latency_ecdf" src="https://github.com/user-attachments/assets/aeb02b2a-1811-4782-abcd-0ae2b6474a23" />
-
-### 3) Boxplot by object (consistency across targets)
-Prediction timing is similar for each object.
+### Boxplot by object (consistency across targets)
+Prediction timing is similar across objects.
 
 <img alt="latency_boxplot_by_object" src="https://github.com/user-attachments/assets/6fcee1ee-e77b-4d25-ba51-a8bd3f9dbc70" />
 
-### 4) Density plot (shape + tail)
+### Density plot (shape + tail)
 
 <img alt="latency_density" src="https://github.com/user-attachments/assets/7fce5668-1d3e-4938-905a-f48059003422" />
 
-### 5) Latency over time (drift / stability)
-
-<img alt="latency_over_time" src="https://github.com/user-attachments/assets/f352293d-59d6-4ce2-8e14-015fb89c0f16" />
-
-### 6) Outlier diagnostics
+### Outliers
 
 <img alt="latency_outliers" src="https://github.com/user-attachments/assets/50413317-12b5-41cc-9072-279fcfee199f" />
 
