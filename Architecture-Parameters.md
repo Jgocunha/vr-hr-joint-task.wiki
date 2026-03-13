@@ -17,10 +17,11 @@ The **Action Execution Field (AEL)** selects the robot’s target action. Excita
 All fields evolve continuously through local excitation, inhibition, and noise, producing smooth and adaptive action selection rather than discrete rule-based decisions.
 
 ## Field Parameters
-
-| Field                                 | Parameters                                                                                                                                                                                                                             |
-| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Action Observation Field (AOL)**    | τ = 100, resting = -5, sigmoid (x_shift = 0, steepness = 4), Gauss kernel self (A = 1, σ = 1.5), noise = 0.001                                                                                                                         |
-| **Action Simulation Field (ASL)**     | τ = 100, resting = -5, sigmoid (0, 4), Lateral interactions (A_exc = 1, σ_exc = 2, A_inh = 0.5, σ_inh = 1.5, S_self = -0.1), Gauss kernel from AOL (A = 2.4, σ = 0.755), noise = 0.001                                                 |
-| **Object Representation Field (ORL)** | τ = 100, resting = -5, sigmoid (0, 4), Gauss kernel self (A = 1, σ = 2), Gauss kernel to ASL (A = 1.9, σ = 0.7), noise = 0.001                                                                                                         |
-| **Action Execution Field (AEL)**      | τ = 100, resting = -5, sigmoid (0, 4), Lateral interactions (A_exc = 4.75, σ_exc = 8.143, A_inh = 3.375, σ_inh = 5.677, S_self = -2.5), Gauss kernel from ASL (A = 1, σ = -1.5), Gauss kernel from ORL (A = 2, σ = 1.5), noise = 0.001 |
+ 
+| Field | Parameters |
+|-------|-----------|
+| **Action Observation Field (AOL)** | τ = 100, resting = -5, sigmoid (x_shift = 0, steepness = 4), Gauss kernel self (σ = 1, A = 1.5, A_glob = 0.05), noise = 0.05 |
+| **Action Simulation Field (ASL)** | τ = 100, resting = -5, sigmoid (0, 4), Gauss kernel self (σ = 1, A = 1.5, A_glob = 0.05), Gauss kernel from AOL (σ = 3.0, A = 0.755), noise = 0.05 |
+| **Object Representation Field (ORL)** | τ = 100, resting = -5, sigmoid (0, 4), Mexican-hat kernel self (σ_exc = 1, A_exc = 2, σ_inh = 0.5, A_inh = 1.5), Gauss kernel to ASL (σ = 1.9, A = 0.7), Gauss kernel to AEL (σ = 3, A = 1.5), noise = 0.05 |
+| **Action Execution Field (AEL)** | τ = 100, resting = -5, sigmoid (0, 4), Gauss kernel self (σ = 2.5, A = 2.8, A_glob = 1.1), Gauss kernel from ASL (σ = 4, A = -2.5), noise = 0.05 |
+ 
